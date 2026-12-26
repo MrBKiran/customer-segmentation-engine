@@ -1,0 +1,111 @@
+{
+  "snapshot": "2011-10-01",
+  "customers": 3616,
+  "audit": {
+    "rows": 541909,
+    "kept": 397884,
+    "missing_customer_id": 135080,
+    "cancellation_lines": 9288,
+    "nonpositive_quantity_lines": 1336,
+    "nonpositive_price_lines": 1181,
+    "excluded_return_value": -896812.49,
+    "identical_lines_kept": 5194
+  },
+  "baseline_quartiles": {
+    "silhouette": 0.21230991607938063,
+    "group_sizes": [
+      1060,
+      1170,
+      683,
+      703
+    ]
+  },
+  "kmeans_by_k": [
+    {
+      "k": 2,
+      "silhouette": 0.4272191443551102,
+      "min_cluster_size": 1335,
+      "seed_ari": 0.9982225152402924
+    },
+    {
+      "k": 3,
+      "silhouette": 0.3546960135065491,
+      "min_cluster_size": 658,
+      "seed_ari": 0.9819783705909678
+    },
+    {
+      "k": 4,
+      "silhouette": 0.36871564859930633,
+      "min_cluster_size": 613,
+      "seed_ari": 0.9897507493009885
+    },
+    {
+      "k": 5,
+      "silhouette": 0.3447126313987073,
+      "min_cluster_size": 208,
+      "seed_ari": 0.996027831535193
+    },
+    {
+      "k": 6,
+      "silhouette": 0.32706572408425966,
+      "min_cluster_size": 232,
+      "seed_ari": 0.9946252904478519
+    },
+    {
+      "k": 7,
+      "silhouette": 0.28438392377456584,
+      "min_cluster_size": 173,
+      "seed_ari": 0.974628583308038
+    },
+    {
+      "k": 8,
+      "silhouette": 0.2812318596317329,
+      "min_cluster_size": 161,
+      "seed_ari": 0.880413476036425
+    }
+  ],
+  "chosen_k": 4,
+  "dbscan": {
+    "eps": 0.5,
+    "clusters": 2,
+    "noise_share": 0.02350663716814159
+  },
+  "segments": [
+    {
+      "cluster": 0,
+      "name": "Recent, repeat, high-spend",
+      "customers": 613,
+      "recency_days": 15.0,
+      "frequency": 8.0,
+      "monetary": 3070.0,
+      "repeat_30d": 0.5595432300163132
+    },
+    {
+      "cluster": 1,
+      "name": "Lapsed, repeat, high-spend",
+      "customers": 1011,
+      "recency_days": 72.0,
+      "frequency": 3.0,
+      "monetary": 982.42,
+      "repeat_30d": 0.29673590504451036
+    },
+    {
+      "cluster": 2,
+      "name": "Lapsed, occasional, low-spend",
+      "customers": 1344,
+      "recency_days": 170.0,
+      "frequency": 1.0,
+      "monetary": 236.66500000000002,
+      "repeat_30d": 0.1324404761904762
+    },
+    {
+      "cluster": 3,
+      "name": "Recent, occasional, low-spend",
+      "customers": 648,
+      "recency_days": 9.0,
+      "frequency": 2.0,
+      "monetary": 572.095,
+      "repeat_30d": 0.24074074074074073
+    }
+  ]
+}
