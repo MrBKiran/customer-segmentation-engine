@@ -11,7 +11,7 @@ You can move the analysis date to see how the groups change over time.
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TD
     xlsx[("Online Retail invoices")] --> ledger["ledger.py<br/>keep completed purchases"]
     ledger --> rfm["rfm.py<br/>recency, frequency, spend<br/>before the chosen date"]
     rfm --> cluster["cluster.py<br/>K-Means, k = 2 to 8"]
