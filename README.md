@@ -43,3 +43,13 @@ Full run record: `reports/metrics.json`.
 ## Limitations
 
 Only completed positive purchases count; returns are reported separately. Segments are descriptive, and the 30-day repeat rate is observed, not predicted.
+
+## Web page
+
+`docs/` is a static page. It shows segment summaries for ten monthly dates. No individual customer rows are published.
+
+```
+python -m http.server -d docs
+```
+
+Then open http://localhost:8000. To refresh the page's data, install `requirements-dev.txt` and run `python -m seg.export` with `PYTHONPATH=src`. `tests/test_site.py` checks the page against the Python code and needs Node.

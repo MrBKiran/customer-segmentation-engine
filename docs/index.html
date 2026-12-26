@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who buys, and how often?</title>
+<meta name="description" content="Customer groups from a year of online retail orders. Move the date to see them change.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent-light:#0f766e;--accent-dark:#3cc5b6}</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Who buys, and how often?</h1>
+<p>Customer groups from a year of online retail orders. Move the date to see them change.</p>
+<p class="small"><a href="#evidence">How well it works</a> &nbsp; <a href="https://github.com/MrBKiran/customer-segmentation-engine">Source code</a></p>
+</div></header>
+<main>
+<div class="wrap layout">
+<div class="controls"></div>
+<section class="stage" aria-live="polite"><div id="result"></div></section>
+</div>
+<div class="wrap evidence" id="evidence"></div>
+</main>
+<footer class="wrap small muted" style="padding-bottom:32px">Data: Daqing Chen, Online Retail, UCI Machine Learning Repository (CC BY 4.0).</footer>
+<div id="tip" role="tooltip"></div>
+<noscript><p class="wrap">This page needs JavaScript.</p></noscript>
+<script src="common.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
