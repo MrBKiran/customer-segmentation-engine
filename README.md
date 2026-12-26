@@ -1,5 +1,7 @@
 # Customer Segmentation Engine
 
+**Live page:** https://mrbkiran.github.io/customer-segmentation-engine/
+
 Group customers by recency, frequency and spend, name each group from its values, and move the analysis date to see how segments change.
 
 ## Setup (Windows PowerShell, Python 3.11)
